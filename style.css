@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-container{
+    width: 100%;
+    height: 100vh;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background: rgba(8, 160, 20,0.5);
+    padding:10px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.container .inputText{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.status-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 10px 0;
+    margin: 10px 0;
+    gap: 20px;
+}
+.status-container .page-container{
+    display: flex;
+    gap: 20px;
+}
+.status-container .clearBtn{
+    padding: 5px;
+    cursor: pointer;
+}
+.page-container p.active{
+    color:white;
+    font-weight: 1000 ;
+}
+.status-container p{
+    cursor: pointer;
+}
+ul li {
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+.check-container{
+    display: flex;
+    align-items: center;
+}
+.task-text{
+    margin-left: 5px;
+}
+.task-text.check{
+    text-decoration: line-through;
+}
+
+
+.list-container img{
+    width:20px;
+    height: 20px;
+    cursor:pointer;
+    margin:0 2px;
+}
+
+.noTask{
+    text-align: center;
+    color: red;
+}

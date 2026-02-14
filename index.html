@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+        <div class="main-container">
+            <div class="container">
+                <input class="inputText" type="text" placeholder="Enter a new task">
+                <div class="status-container">
+                    <div class="page-container">
+                        <p class="active" id="all">All</p>
+                        <p id="pending">Pending</p>
+                        <p id="complete">Complete</p>
+                    </div>
+                    
+                    <button onclick="clearBtn()" class="clearBtn">Clear</button>
+                </div>
+                <ul class="allList">
+                  
+                    
+                </ul>
+            </div>
+        </div>
+</body>
+<script src="app.js"></script>
+</html>
